@@ -17,8 +17,8 @@ function getNamaTamuFromURL() {
   const nama = params.get('to') || params.get('nama') || params.get('tamu');
   
   if (nama) {
-    // Decode URL encoding dan kapitalisasi
-    return decodeURIComponent(nama);
+    // Bersihkan encoding serta tanda kutip yang tidak sengaja tersimpan di nama tamu.
+    return decodeURIComponent(nama).trim().replace(/^["']+|["']+$/g, '').trim();
   }
   return 'Bapak/Ibu/Saudara/i';
 }
@@ -50,9 +50,12 @@ async function generateLinksFromExcel(file) {
           const nama = row.Nama || row.nama || row.NAMA || row['Nama Tamu'] || row['nama tamu'];
           
           if (nama) {
-            const encodedNama = encodeURIComponent(nama.trim());
+            const namaTamu = String(nama).trim().replace(/^["']+|["']+$/g, '').trim();
+            if (!namaTamu) return null;
+
+            const encodedNama = encodeURIComponent(namaTamu);
             return {
-              nama: nama,
+              nama: namaTamu,
               link: `${baseURL}?to=${encodedNama}`
             };
           }
