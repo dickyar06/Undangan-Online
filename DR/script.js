@@ -340,14 +340,22 @@ function sendToGoogleSheets(ucapan) {
 function shareToWhatsApp() {
   // Add Assalamualaikum + guest name in WhatsApp share message
 
-  const nama = CONFIG.namaPengantin.wanita + ' & ' + CONFIG.namaPengantin.pria;
+  const nama = CONFIG.namaPengantin.pria + ' & ' + CONFIG.namaPengantin.wanita;
   const tanggal = CONFIG.tanggalPernikahan.toLocaleDateString('en-GB', { 
     year: 'numeric', 
     month: 'long', 
     day: 'numeric' 
   });
   
-  const message = `Assalamu'alaikum Warahmatullahi Wabarakatuh \n\nTanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami: \n\n${nama}\n${tanggal} \n\nUntuk informasi lengkap mengenai waktu, lokasi, dan rangkaian acara, silakan mengunjungi undangan digital kami melalui tautan berikut: \n\n${window.location.href} \n\nKehadiran dan doa restu dari Bapak/Ibu/Saudara/i akan menjadi hadiah terindah bagi kami. Terima kasih atas doa dan dukungannya. 🙏🏻💐 \nMohon maaf karena undangan ini kami sampaikan melalui pesan digital. \nAtas perhatian dan kehadirannya, kami ucapkan terima kasih. \n\nWassalamu'alaikum Warahmatullahi Wabarakatuh`;
+  const message = `Assalamu'alaikum Warahmatullahi Wabarakatuh \n\n 
+  Tanpa mengurangi rasa hormat, perkenankan kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada acara pernikahan kami: \n\n
+  ${nama}\n${tanggal} \n\n
+  Untuk informasi lengkap mengenai waktu, lokasi, dan rangkaian acara, silakan mengunjungi undangan digital kami melalui tautan berikut: \n\n
+  ${window.location.href} \n\n
+  Kehadiran dan doa restu dari Bapak/Ibu/Saudara/i akan menjadi hadiah terindah bagi kami. Terima kasih atas doa dan dukungannya. \n
+  Mohon maaf karena undangan ini kami sampaikan melalui pesan digital. \n
+  Atas perhatian dan kehadirannya, kami ucapkan terima kasih. \n\n
+  Wassalamu'alaikum Warahmatullahi Wabarakatuh`;
   const whatsappURL = `https://wa.me/?text=${encodeURIComponent(message)}`;
   window.open(whatsappURL, '_blank');
 }
