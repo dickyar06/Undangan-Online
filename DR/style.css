@@ -49,7 +49,7 @@ body {
 
 /* Background tiap section invitation (beda warna) */
 #pengantin-intro.section {
-  background: url('assets/nunjuk.jpeg') center/cover no-repeat fixed;
+  background: url('assets/bisikin.jpeg') center/cover no-repeat fixed;
 }
 
 #surat.section {
@@ -662,15 +662,22 @@ body {
 /* ==================== */
 #gift {
   background: #1a1a2e;
-  padding-top: 20px;
-  padding-bottom: 20px;
+  min-height: 60vh;
+  padding-top: 18px;
+  padding-bottom: 18px;
 }
 
-
+#gift .section-content {
+  gap: 12px;
+}
 
 .gift-desc {
   color: #aaa;
-  margin-bottom: 30px;
+  margin-bottom: 18px;
+}
+
+.gift-action {
+  margin-top: 6px;
 }
 
 .gift-cards {
