@@ -368,15 +368,15 @@ function openGiftModal() {
     <div class="gift-details-block">
       <div class="gift-section">
         <h4>Bank BCA</h4>
-        <p class="rekening">1234567890</p>
-        <p class="atas-nama">a.n. Rahmanisya</p>
-        <button type="button" class="btn-copy" onclick="copyRekening('1234567890')">📋 Copy Number</button>
+        <p class="rekening">7751409013</p>
+        <p class="atas-nama">a.n. Dicky Abdul Rachman</p>
+        <button type="button" class="btn-copy" onclick="copyRekening('7751409013')">📋 Copy Number</button>
       </div>
       <div class="gift-section">
         <h4>Bank Mandiri</h4>
-        <p class="rekening">0987654321</p>
+        <p class="rekening">1320025370280</p>
         <p class="atas-nama">a.n. Dicky Abdul Rachman</p>
-        <button type="button" class="btn-copy" onclick="copyRekening('0987654321')">📋 Copy Number</button>
+        <button type="button" class="btn-copy" onclick="copyRekening('1320025370280')">📋 Copy Number</button>
       </div>
       <div class="gift-section">
         <h4>Physical Gift Address</h4>
