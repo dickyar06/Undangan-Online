@@ -213,7 +213,7 @@ body {
   line-height: 1.05;
 }
 
-/* Biar tulisan cursive lebih terbaca/“nyambung” */
+/* Biar tulisan cursive lebih terbaca/â€œnyambungâ€ */
 .nama-tamu,
 .cover-content .nama-pengantin,
 .nama-pengantin-besar,
@@ -1349,4 +1349,561 @@ body {
   }
 }
 
+/* ==================== */
+/* LUXURY EDITORIAL     */
+/* ==================== */
+:root {
+  --ink: #090c0b;
+  --deep: #101513;
+  --forest: #1a2a22;
+  --olive: #69735a;
+  --sage: #b7bea8;
+  --cream: #f4f0e6;
+  --paper: #fbfaf5;
+  --gold: #b8a96d;
+  --gold-pale: #d8cfaa;
+}
 
+body {
+  background:
+    radial-gradient(circle at 50% 12%, rgba(184, 169, 109, 0.08), transparent 28rem),
+    #080a09;
+}
+
+.section {
+  width: 100%;
+  max-width: 680px;
+  min-height: 760px;
+  margin: 0 auto;
+  padding: 58px 32px;
+}
+
+.section-content {
+  position: relative;
+  max-width: 610px;
+  margin: 0 auto;
+}
+
+.section:not(.cover):not(.footer) .section-content {
+  padding: 38px 32px;
+  border: 1px solid rgba(216, 207, 170, 0.42);
+  background: rgba(9, 12, 11, 0.72);
+  backdrop-filter: blur(8px);
+}
+
+.section:not(.cover):not(.footer) .section-content::before,
+.section:not(.cover):not(.footer) .section-content::after {
+  content: "";
+  position: absolute;
+  width: 54px;
+  height: 54px;
+  pointer-events: none;
+}
+
+.section:not(.cover):not(.footer) .section-content::before {
+  top: 10px;
+  left: 10px;
+  border-top: 1px solid var(--gold-pale);
+  border-left: 1px solid var(--gold-pale);
+}
+
+.section:not(.cover):not(.footer) .section-content::after {
+  right: 10px;
+  bottom: 10px;
+  border-right: 1px solid var(--gold-pale);
+  border-bottom: 1px solid var(--gold-pale);
+}
+
+.cover {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(6, 9, 8, 0.18), rgba(6, 9, 8, 0.82)),
+    url('assets/nunjuk.jpeg') center 42%/cover no-repeat;
+}
+
+.cover .overlay {
+  background: linear-gradient(180deg, rgba(5, 8, 7, 0.28), rgba(5, 8, 7, 0.66));
+}
+
+.cover-content {
+  width: min(90%, 520px);
+  padding: 48px 24px 38px;
+  border: 1px solid rgba(216, 207, 170, 0.68);
+  background: rgba(8, 11, 10, 0.38);
+  backdrop-filter: blur(5px);
+}
+
+.label-undangan,
+.tanggal-nikah,
+.field-label,
+.ayat-sumber,
+.footer-date {
+  font-family: 'Cormorant Garamond', serif;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+}
+
+.label-undangan {
+  color: var(--gold-pale);
+}
+
+.nama-pengantin,
+.nama-pengantin-besar,
+.section-title,
+.footer-names {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.nama-pengantin {
+  color: var(--cream);
+  font-size: clamp(3.5rem, 10vw, 5.6rem);
+  line-height: 0.9;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
+}
+
+.tanggal-nikah {
+  color: var(--gold-pale);
+  font-size: 0.92rem;
+  margin-top: 24px;
+}
+
+.tamu-container {
+  border: 0;
+  border-top: 1px solid rgba(216, 207, 170, 0.42);
+  border-bottom: 1px solid rgba(216, 207, 170, 0.42);
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  margin: 28px 0;
+  padding: 18px 20px;
+}
+
+.tamu-container p:first-child {
+  color: var(--gold-pale);
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.nama-tamu {
+  color: var(--cream);
+  font-family: 'Allura', cursive;
+  font-size: 2.2rem;
+}
+
+.btn-buka,
+.btn-maps,
+.btn-gift,
+.btn-kirim {
+  border-radius: 2px;
+  background: var(--cream);
+  color: var(--ink);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+.btn-buka:hover,
+.btn-maps:hover,
+.btn-gift:hover,
+.btn-kirim:hover {
+  background: var(--gold-pale);
+  box-shadow: none;
+}
+
+#pengantin-intro.section,
+#countdown.section,
+#ucapan.section,
+#gift.section,
+#mempelai,
+#galeri,
+#love-story,
+#surat {
+  background-position: center;
+  background-size: cover;
+}
+
+#pengantin-intro.section {
+  background:
+    linear-gradient(rgba(10, 15, 13, 0.74), rgba(10, 15, 13, 0.92)),
+    url('assets/bisikin.jpeg') center/cover no-repeat;
+}
+
+#pengantin-intro .section-content {
+  background: transparent;
+  border: 0;
+}
+
+#pengantin-intro .bismillah {
+  color: var(--gold-pale);
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.ayat {
+  color: #e7e3d7;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+}
+
+.nama-pengantin-besar {
+  color: var(--cream);
+  font-size: clamp(4.2rem, 12vw, 6.2rem);
+  font-style: italic;
+}
+
+#surat {
+  background:
+    linear-gradient(rgba(239, 235, 221, 0.94), rgba(239, 235, 221, 0.94)),
+    url('assets/foto_couple_1.jpeg') center/cover no-repeat;
+}
+
+#surat .section-content {
+  background: rgba(250, 248, 241, 0.94);
+  border-color: rgba(105, 115, 90, 0.55);
+}
+
+#surat .section-content::before,
+#surat .section-content::after {
+  border-color: var(--olive);
+}
+
+.section-title {
+  color: var(--cream);
+  font-size: clamp(2.7rem, 8vw, 4rem);
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+#surat .section-title,
+#surat .surat-box p,
+#surat .mempelai h3,
+#surat .mempelai p,
+#surat .dan {
+  color: var(--forest);
+}
+
+.surat-box {
+  border: 0;
+  background: transparent;
+  border-radius: 0;
+  padding: 12px 4px;
+}
+
+.surat-box p,
+.mempelai p,
+.event-card p,
+.gift-desc,
+.ucapan-item .pesan {
+  color: #d7d8cf;
+}
+
+#surat .surat-box p,
+#surat .mempelai p {
+  color: #59604f;
+}
+
+.pasangan-names {
+  margin: 28px 0;
+}
+
+.mempelai h3,
+.event-card h4,
+.gift-modal-card h3 {
+  color: var(--gold-pale);
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+}
+
+.dan {
+  color: var(--gold-pale);
+  font-family: 'Allura', cursive;
+}
+
+#countdown {
+  background:
+    linear-gradient(rgba(11, 16, 14, 0.82), rgba(11, 16, 14, 0.92)),
+    url('assets/foto_couple_3.jpeg') center/cover no-repeat;
+}
+
+.countdown-timer {
+  gap: 8px;
+  margin: 28px 0 34px;
+}
+
+.time-box {
+  min-width: 92px;
+  border: 1px solid rgba(216, 207, 170, 0.42);
+  border-radius: 0;
+  background: rgba(244, 240, 230, 0.08);
+  padding: 18px 12px;
+}
+
+.time-box span {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.time-box label,
+.event-card p {
+  color: var(--sage);
+}
+
+.event-card {
+  max-width: none;
+  border: 1px solid rgba(216, 207, 170, 0.28);
+  border-radius: 0;
+  background: rgba(244, 240, 230, 0.05);
+}
+
+#galeri {
+  background:
+    linear-gradient(rgba(239, 235, 221, 0.82), rgba(239, 235, 221, 0.95)),
+    url('assets/foto_couple_2.jpeg') center/cover no-repeat;
+}
+
+#galeri .section-content,
+#love-story .section-content {
+  background: rgba(244, 240, 230, 0.9);
+  border-color: rgba(105, 115, 90, 0.5);
+}
+
+#galeri .section-title,
+#galeri .section-content,
+#love-story .section-title {
+  color: var(--forest);
+}
+
+#galeri .section-content::before,
+#galeri .section-content::after,
+#love-story .section-content::before,
+#love-story .section-content::after {
+  border-color: var(--olive);
+}
+
+.gallery-container {
+  gap: 12px;
+  padding: 4px 2px 12px;
+}
+
+.gallery-item {
+  width: 280px;
+  height: 360px;
+  border-radius: 0;
+  border: 8px solid var(--paper);
+  box-shadow: 0 10px 24px rgba(31, 42, 34, 0.18);
+}
+
+.gallery-item:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+#love-story {
+  background:
+    linear-gradient(rgba(239, 235, 221, 0.88), rgba(239, 235, 221, 0.96)),
+    url('assets/foto_couple_4.jpeg') center/cover no-repeat;
+}
+
+.timeline::before {
+  background: linear-gradient(180deg, var(--olive), rgba(105, 115, 90, 0.15));
+}
+
+.timeline-marker {
+  background: var(--forest);
+  color: var(--cream);
+  border: 1px solid var(--gold-pale);
+  border-radius: 0;
+}
+
+.timeline-content {
+  background: transparent;
+  border: 1px solid rgba(105, 115, 90, 0.35);
+  border-radius: 0;
+}
+
+.timeline-content h4 {
+  color: var(--forest);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+}
+
+.timeline-content p {
+  color: #59604f;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.05rem;
+}
+
+#mempelai {
+  background:
+    linear-gradient(rgba(12, 17, 15, 0.84), rgba(12, 17, 15, 0.94)),
+    url('assets/foto_couple_5.png') center/cover no-repeat;
+}
+
+.mempelai-cards {
+  gap: 18px;
+}
+
+.mempelai-card {
+  max-width: 230px;
+  min-width: 210px;
+  border: 1px solid rgba(216, 207, 170, 0.32);
+  border-radius: 0;
+  background: rgba(244, 240, 230, 0.04);
+  padding: 24px 18px;
+}
+
+.mempelai-photo {
+  width: 150px;
+  height: 150px;
+  border: 1px solid var(--gold-pale);
+  border-radius: 50%;
+  padding: 7px;
+}
+
+.mempelai-card h3 {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+}
+
+.social-link {
+  color: var(--gold-pale);
+}
+
+#ucapan {
+  background:
+    linear-gradient(rgba(239, 235, 221, 0.92), rgba(239, 235, 221, 0.96)),
+    url('assets/foto_couple_6.jpg') center/cover no-repeat;
+}
+
+#ucapan .section-content {
+  background: rgba(250, 248, 241, 0.94);
+  border-color: rgba(105, 115, 90, 0.55);
+}
+
+#ucapan .section-content::before,
+#ucapan .section-content::after {
+  border-color: var(--olive);
+}
+
+#ucapan .section-title,
+#ucapan .field-label {
+  color: var(--forest);
+}
+
+.form-ucapan input,
+.form-ucapan textarea,
+.form-ucapan select,
+.field-orang input,
+.rsvp-grid .field-kehadiran select {
+  border: 1px solid rgba(105, 115, 90, 0.42);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.58);
+  color: var(--forest);
+}
+
+.form-ucapan input::placeholder,
+.form-ucapan textarea::placeholder {
+  color: #7b806f;
+}
+
+.field-label {
+  color: #626958;
+}
+
+.ucapan-item {
+  border: 1px solid rgba(105, 115, 90, 0.25);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.48);
+}
+
+.ucapan-item .nama,
+.ucapan-item .kehadiran {
+  color: var(--forest);
+}
+
+.ucapan-item .pesan {
+  color: #59604f;
+}
+
+#gift {
+  background:
+    linear-gradient(rgba(12, 17, 15, 0.78), rgba(12, 17, 15, 0.9)),
+    url('assets/foto_couple_1.jpeg') center/cover no-repeat;
+}
+
+.gift-desc {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.08rem;
+}
+
+.gift-modal-card {
+  border-radius: 0;
+  background: var(--cream);
+  color: var(--forest);
+}
+
+.gift-modal-card h3,
+.gift-modal-card h4,
+.gift-modal-card p,
+.gift-modal-card .rekening,
+.gift-modal-card .atas-nama {
+  color: var(--forest);
+}
+
+.footer {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  background:
+    linear-gradient(rgba(8, 10, 9, 0.88), rgba(8, 10, 9, 0.96)),
+    url('assets/nunjuk.jpeg') center/cover no-repeat;
+  border-top: 1px solid rgba(216, 207, 170, 0.32);
+}
+
+.footer-names {
+  color: var(--cream);
+  font-style: italic;
+}
+
+.btn-music {
+  border: 1px solid rgba(216, 207, 170, 0.65);
+  border-radius: 50%;
+  background: rgba(16, 21, 19, 0.92);
+  color: var(--cream);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 768px) {
+  .section {
+    max-width: none;
+    min-height: 680px;
+    padding: 42px 18px;
+  }
+
+  .section:not(.cover):not(.footer) .section-content {
+    padding: 32px 18px;
+  }
+
+  .cover-content {
+    width: calc(100% - 36px);
+  }
+
+  .nama-pengantin {
+    font-size: 3.5rem;
+  }
+
+  .gallery-item {
+    width: 72vw;
+    height: 86vw;
+  }
+
+  .mempelai-cards {
+    gap: 12px;
+  }
+
+  .mempelai-card {
+    max-width: 280px;
+  }
+}
