@@ -368,20 +368,23 @@ function openGiftModal() {
     <div class="gift-details-block">
       <div class="gift-section">
         <h4>Bank BCA</h4>
-        <p class="rekening">7751409013</p>
+        <div class="rekening-row">
+          <p class="rekening">7751409013</p>
+          <button type="button" class="btn-copy" onclick="copyRekening('7751409013')">📋 Copy Number</button>
+        </div>
         <p class="atas-nama">a.n. Dicky Abdul Rachman</p>
-        <button type="button" class="btn-copy" onclick="copyRekening('7751409013')">📋 Copy Number</button>
       </div>
       <div class="gift-section">
         <h4>Bank Mandiri</h4>
-        <p class="rekening">1320025370280</p>
+        <div class="rekening-row">
+          <p class="rekening">1320025370280</p>
+          <button type="button" class="btn-copy" onclick="copyRekening('1320025370280')">📋 Copy Number</button>
+        </div>
         <p class="atas-nama">a.n. Dicky Abdul Rachman</p>
-        <button type="button" class="btn-copy" onclick="copyRekening('1320025370280')">📋 Copy Number</button>
       </div>
       <div class="gift-section">
         <h4>Physical Gift Address</h4>
-        <p>Jl. Mangga Dua Gg. Babakan Ciamis I No. 30B RT 01 RW 01 Desa Sukapura</p>
-        <p>Kec. Dayeuhkolot, Kabupaten Bandung</p>
+        <p>Jl. Mangga Dua Gg. Babakan Ciamis I No. 30B RT 01 RW 01 Desa Sukapura Kec. Dayeuhkolot, Kabupaten Bandung</p>
         <p>Phone: 0813-1332-0994 (Dicky)</p>
       </div>
     </div>

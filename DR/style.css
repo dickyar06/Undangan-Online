@@ -42,7 +42,7 @@ body {
 /* 1. COVER / HALAMAN AWAL */
 /* ==================== */
 .cover {
-  background: url('assets/nunjuk.jpeg') center/cover no-repeat fixed;
+  background: url('assets/tangga.jpg') center/cover no-repeat fixed;
   position: relative;
   overflow: hidden;
 }
@@ -62,10 +62,6 @@ body {
 
 #galeri.section {
   background: linear-gradient(135deg, #1a1a2e 0%, #111827 100%);
-}
-
-#mempelai.section {
-  background: linear-gradient(135deg, #0f172a 0%, #1a1a2e 100%);
 }
 
 #ucapan.section {
@@ -375,13 +371,6 @@ body {
   box-shadow: 0 5px 20px rgba(201, 162, 39, 0.5);
 }
 
-
-/* ==================== */
-/* 5. PROFIL MEMPELAI   */
-/* ==================== */
-#mempelai {
-  background: #1a1a2e;
-}
 
 .mempelai-cards {
   display: flex;
@@ -814,6 +803,13 @@ body {
   font-size: 1.5rem;
   font-weight: 700;
   color: #fff;
+  margin-bottom: 0;
+}
+
+.gift-modal-card .rekening-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   margin-bottom: 10px;
 }
 
@@ -825,6 +821,28 @@ body {
 .gift-modal-card .btn-copy {
   display: inline-flex;
   align-items: center;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .gift-modal-card {
+    width: calc(100% - 24px);
+    padding: 20px;
+  }
+
+  .gift-modal-card .rekening {
+    font-size: clamp(1rem, 4vw, 1.25rem);
+  }
+
+  .gift-modal-card .rekening-row {
+    gap: 8px;
+  }
+
+  .gift-modal-card .btn-copy {
+    padding: 6px 8px;
+    font-size: 0.78rem;
+  }
 }
 
 /* ==================== */
@@ -1418,7 +1436,7 @@ body {
   min-height: 100vh;
   background:
     linear-gradient(180deg, rgba(6, 9, 8, 0.18), rgba(6, 9, 8, 0.82)),
-    url('assets/nunjuk.jpeg') center 42%/cover no-repeat;
+    url('assets/tangga.jpg') center 42%/cover no-repeat;
 }
 
 .cover .overlay {
@@ -1456,10 +1474,18 @@ body {
 }
 
 .nama-pengantin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   color: var(--cream);
   font-size: clamp(3.5rem, 10vw, 5.6rem);
-  line-height: 0.9;
+  line-height: 0.82;
   text-shadow: 0 4px 24px rgba(0, 0, 0, 0.55);
+}
+
+.nama-pengantin-penghubung {
+  font-size: 0.72em;
+  line-height: 0.95;
 }
 
 .tanggal-nikah {
@@ -1488,8 +1514,12 @@ body {
 
 .nama-tamu {
   color: var(--cream);
-  font-family: 'Allura', cursive;
-  font-size: 2.2rem;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(1rem, 3.5vw, 1.25rem);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
 }
 
 .btn-buka,
@@ -1516,7 +1546,6 @@ body {
 #countdown.section,
 #ucapan.section,
 #gift.section,
-#mempelai,
 #galeri,
 #love-story,
 #surat {
@@ -1527,7 +1556,7 @@ body {
 #pengantin-intro.section {
   background:
     linear-gradient(rgba(10, 15, 13, 0.74), rgba(10, 15, 13, 0.92)),
-    url('assets/bisikin.jpeg') center/cover no-repeat;
+    url('assets/tangga.jpg') center/cover no-repeat;
 }
 
 #pengantin-intro .section-content {
@@ -1547,9 +1576,13 @@ body {
 }
 
 .nama-pengantin-besar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   color: var(--cream);
   font-size: clamp(4.2rem, 12vw, 6.2rem);
   font-style: italic;
+  line-height: 0.88;
 }
 
 #surat {
@@ -1734,12 +1767,6 @@ body {
   font-size: 1.05rem;
 }
 
-#mempelai {
-  background:
-    linear-gradient(rgba(12, 17, 15, 0.84), rgba(12, 17, 15, 0.94)),
-    url('assets/foto_couple_5.png') center/cover no-repeat;
-}
-
 .mempelai-cards {
   gap: 18px;
 }
@@ -1769,6 +1796,30 @@ body {
 
 .social-link {
   color: var(--gold-pale);
+}
+
+#surat .mempelai-cards {
+  margin-bottom: 20px;
+}
+
+#surat .mempelai-card {
+  max-width: 300px;
+  min-width: 0;
+  flex: 1 1 220px;
+  border-color: rgba(105, 115, 90, 0.35);
+  background: rgba(105, 115, 90, 0.06);
+}
+
+#surat .mempelai-card h3 {
+  color: var(--forest);
+}
+
+#surat .mempelai-photo {
+  border-color: var(--olive);
+}
+
+#surat .social-link {
+  color: var(--olive);
 }
 
 #ucapan {
