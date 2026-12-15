@@ -1390,9 +1390,9 @@ body {
 
 .section {
   width: 100%;
-  max-width: 680px;
+  max-width: none;
   min-height: 760px;
-  margin: 0 auto;
+  margin: 0;
   padding: 58px 32px;
 }
 
@@ -1905,7 +1905,7 @@ body {
 
 .footer {
   width: 100%;
-  max-width: 680px;
+  max-width: none;
   margin: 0 auto;
   background:
     linear-gradient(rgba(8, 10, 9, 0.88), rgba(8, 10, 9, 0.96)),
